@@ -141,4 +141,4 @@ Every repository above follows the same bar:
 
 ---
 
-<p align="center"><sub>Open to freelance projects and collaborations — reach out on <a href="https://www.linkedin.com/in/leonachata">LinkedIn</a> or by <a href="mailto:leonyemin@gmail.com">email</a>.</sub></p>
+<p align="center"><sub>Open to freelance projects and collaborations — reach out on <a href="https://www.linkedin.com/in/leonachata">LinkedIn</a> or by <a href="mailto:contacto@leon-achata.com">email</a>.</sub></p>
