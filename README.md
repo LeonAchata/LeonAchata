@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner/banner.svg" alt="Leon Achata — Software Engineer, GenAI Systems" width="100%" />
+  <img src="banner/banner.svg" alt="Leon Achata - Software Engineer, GenAI Systems" width="100%" />
 </p>
 
 <p align="center">
@@ -11,28 +11,28 @@
 
 ## About me
 
-I'm a **Software Engineer** who designs and ships production systems end to end — from typed Python and TypeScript backends to cloud infrastructure and the web front ends that sit on top. My specialty is **Generative AI**: LLM agents, RAG pipelines and workflow automation built to enterprise standards of reliability, security and scale.
+I'm a **Software Engineer** who designs and ships production systems end to end, from typed Python and TypeScript backends to cloud infrastructure and the web front ends that sit on top. My specialty is **Generative AI**: LLM agents, RAG pipelines and workflow automation built to enterprise standards of reliability, security and scale.
 
 Currently I'm a **GenAI Engineer at TCS, working on enterprise projects for Apple**, where I lead the design and delivery of LLM-powered automation that connects internal tools into end-to-end workflows, alongside engineering teams across the Americas and APAC.
 
 ```python
 leon = {
     "role":      "Software Engineer · GenAI Systems",
-    "now":       "GenAI Engineer @ TCS — enterprise projects for Apple",
+    "now":       "GenAI Engineer @ TCS, enterprise projects for Apple",
     "builds":    ["LLM agents", "RAG pipelines", "APIs & backends", "full-stack web apps"],
     "ships_on":  ["AWS", "Docker", "Kubernetes (EKS)"],
-    "studying":  "B.Sc. Software Engineering — Universidad Católica del Uruguay",
+    "studying":  "B.Sc. Software Engineering, Universidad Católica del Uruguay",
 }
 ```
 
 ## What I work on
 
-- **Agentic systems** — multi-agent orchestration with LangGraph, Google ADK and MCP; native tool calling, planning, self-correction and human-in-the-loop flows.
-- **RAG & retrieval** — structure-aware ingestion, hybrid retrieval (dense + BM25 + learned sparse), cross-encoder reranking, cited answers and retrieval evals.
-- **Backend engineering** — typed, tested services in Python (FastAPI, Pydantic) and TypeScript (Node.js), REST and GraphQL APIs, SQL and NoSQL data models.
-- **Full-stack products** — Next.js / React front ends connected to AI backends, with streaming UIs, from prototype to production.
-- **Cloud & DevOps** — containerized deployments on AWS (EKS, Lambda, Bedrock, S3, IoT Core, CloudWatch), infrastructure as code with AWS CDK and Terraform, CI/CD.
-- **Data engineering** — PySpark pipelines and data processing for analytics and model workloads.
+- **Agentic systems:** multi-agent orchestration with LangGraph, Google ADK and MCP; native tool calling, planning, self-correction and human-in-the-loop flows.
+- **RAG & retrieval:** structure-aware ingestion, hybrid retrieval (dense + BM25 + learned sparse), cross-encoder reranking, cited answers and retrieval evals.
+- **Backend engineering:** typed, tested services in Python (FastAPI, Pydantic) and TypeScript (Node.js), REST and GraphQL APIs, SQL and NoSQL data models.
+- **Full-stack products:** Next.js / React front ends connected to AI backends, with streaming UIs, from prototype to production.
+- **Cloud & DevOps:** containerized deployments on AWS (EKS, Lambda, Bedrock, S3, IoT Core, CloudWatch), infrastructure as code with AWS CDK and Terraform, CI/CD.
+- **Data engineering:** PySpark pipelines and data processing for analytics and model workloads.
 
 ## Featured projects
 
@@ -80,10 +80,10 @@ leon = {
 
 Every repository above follows the same bar:
 
-- **Typed and validated** — Pydantic schemas at every boundary, strict typing where it pays off.
-- **Measured, not assumed** — retrieval and agent quality are tracked with benchmarks (execution accuracy, Hit@k, MRR) instead of vibes.
-- **Safe by default** — read-only execution, least-privilege roles and credentials, guards on model output, graceful degradation when a dependency fails.
-- **Reproducible** — Docker Compose or infrastructure as code (CDK, Terraform), one-command setup and documented architecture.
+- **Typed and validated:** Pydantic schemas at every boundary, strict typing where it pays off.
+- **Measured, not assumed:** retrieval and agent quality are tracked with benchmarks (execution accuracy, Hit@k, MRR) instead of vibes.
+- **Safe by default:** read-only execution, least-privilege roles and credentials, guards on model output, graceful degradation when a dependency fails.
+- **Reproducible:** Docker Compose or infrastructure as code (CDK, Terraform), one-command setup and documented architecture.
 
 ## Tech stack
 
@@ -125,10 +125,10 @@ Every repository above follows the same bar:
 
 | Role | Company | Period |
 | --- | --- | --- |
-| **GenAI Engineer** — enterprise LLM workflow automation, RAG and agent orchestration | TCS · client: Apple | Mar 2026 – present |
-| **AI Engineer** — multi-agent systems (LangGraph, MCP) deployed on AWS EKS/Bedrock | JLR Analytics | Sep 2025 – Feb 2026 |
-| **AI/ML Developer** — LLM agents and RAG pipelines for research workloads | Universidad Peruana Cayetano Heredia | Apr 2025 – Sep 2025 |
-| **AI/ML Developer · Data Scientist** — NLP models, transformers, data pipelines | Cardiomed SAC | Oct 2023 – Mar 2025 |
+| **GenAI Engineer:** enterprise LLM workflow automation, RAG and agent orchestration | TCS · client: Apple | Mar 2026 – present |
+| **AI Engineer:** multi-agent systems (LangGraph, MCP) deployed on AWS EKS/Bedrock | JLR Analytics | Sep 2025 – Feb 2026 |
+| **AI/ML Developer:** LLM agents and RAG pipelines for research workloads | Universidad Peruana Cayetano Heredia | Apr 2025 – Sep 2025 |
+| **AI/ML Developer · Data Scientist:** NLP models, transformers, data pipelines | Cardiomed SAC | Oct 2023 – Mar 2025 |
 | **Data Scientist · Data Analyst** | Asociación Educativa Waymaku | Jan 2020 – Oct 2023 |
 
 ## Certifications
@@ -141,4 +141,4 @@ Every repository above follows the same bar:
 
 ---
 
-<p align="center"><sub>Open to freelance projects and collaborations — reach out on <a href="https://www.linkedin.com/in/leonachata">LinkedIn</a> or by <a href="mailto:contacto@leon-achata.com">email</a>.</sub></p>
+<p align="center"><sub>Open to freelance projects and collaborations. Reach out on <a href="https://www.linkedin.com/in/leonachata">LinkedIn</a> or by <a href="mailto:contacto@leon-achata.com">email</a>.</sub></p>
