@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/leonachata"><img src="https://img.shields.io/badge/LinkedIn-leonachata-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:leonyemin@gmail.com"><img src="https://img.shields.io/badge/Email-leonyemin%40gmail.com-D97757?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:contacto@leon-achata.com"><img src="https://img.shields.io/badge/Email-contacto%40leon--achata.com-D97757?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Based%20in-Montevideo%2C%20UY-161412?style=flat-square" alt="Montevideo, Uruguay" />
   <img src="https://img.shields.io/badge/Languages-EN%20(C2)%20·%20ES%20·%20PT-161412?style=flat-square" alt="Languages" />
 </p>
